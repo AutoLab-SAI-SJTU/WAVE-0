@@ -74,7 +74,9 @@ def main() -> None:
     all_successes = [value for row in validated for value in row["successes"]]
     task_rates = [float(row["pc_success"]) for row in validated]
     by_suite: dict[str, list[dict[str, Any]]] = defaultdict(list)
-    for row in rows:
+    # Validation copies each row and adds validation_error. Group those copies
+    # so membership in `validated` below does not reject every original row.
+    for row in validated + invalid:
         by_suite[row["suite"]].append(row)
 
     per_suite: dict[str, Any] = {}
