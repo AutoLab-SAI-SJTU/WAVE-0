@@ -16,6 +16,7 @@ We introduce **WAVE-0 (World-model-Augmented VLA Execution)**, a framework that 
 
 ## 🔥 News
 
+- **[2026-12-18]** 🎉 WAVE-0 has been accepted to **ICLR 2027**!
 - **[2026-10-14]** 👋 Upload paper and init project. [Read](https://arxiv.org/abs/2610.18568)
 
 ## 📝 Open-Source Plan
